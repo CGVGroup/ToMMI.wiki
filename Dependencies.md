@@ -1,1 +1,1 @@
-The only external dependencies is the [Math.NET Numerics] (https://numerics.mathdotnet.com/) C# math library used to compute complex matrices operations in order to solve a [Least squares] (https://en.wikipedia.org/wiki/Least_squares) problem.   
+The only external dependency is the [Math.NET Numerics] (https://numerics.mathdotnet.com/) C# math library used to compute complex matrices operations in order to solve a [Least squares] (https://en.wikipedia.org/wiki/Least_squares) problem.   
