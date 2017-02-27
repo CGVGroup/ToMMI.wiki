@@ -1,3 +1,3 @@
-* Project Folder Structure
-* Token Design
-* Framework Usage
+##Project Folder Structure
+##Token Design
+##Framework Usage
