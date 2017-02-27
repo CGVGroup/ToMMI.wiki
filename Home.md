@@ -5,9 +5,9 @@ ToMMI (TOkens for Multiplatform tangible Mobile Interaction), a robust and low-c
 ##Features
 ##Getting Started
 ##TOC
-* Project Folder Structure
-* Token Design
-* Framework Usage
+* [Project Folder Structure](https://github.com/CGVGroup/ToMMI/wiki/Project-Folder-Structure)
+* [Token Design](https://github.com/CGVGroup/ToMMI/wiki/Token-Design)
+* [Framework Usage](https://github.com/CGVGroup/ToMMI/wiki/Framework-Usage)
 
 ##Need Help?
 If you encounter problems using the ToMMI framework please don't hesitate to contact us at cgvg.poli@gmail.com
