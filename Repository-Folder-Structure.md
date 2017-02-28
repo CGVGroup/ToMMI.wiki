@@ -1,5 +1,3 @@
-#Repository Folder Structure
-
 The repository is divided into two main sub-folders:
 * [Source] (https://github.com/CGVGroup/ToMMI/tree/master/Source)
 * [TokenDesign] (https://github.com/CGVGroup/ToMMI/tree/master/TokenDesign)
