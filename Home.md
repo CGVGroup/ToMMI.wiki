@@ -18,7 +18,7 @@ The framework comes as a Unity project. The best way to install it is to downloa
 * [Project Folder Structure](https://github.com/CGVGroup/ToMMI/wiki/Project-Folder-Structure)
 * [Token Design](https://github.com/CGVGroup/ToMMI/wiki/Token-Design)
 * [Framework Usage](https://github.com/CGVGroup/ToMMI/wiki/Framework-Usage)
-* [Dependencies] (https://github.com/CGVGroup/ToMMI/wiki/Dependencies)
+* [Dependencies](https://github.com/CGVGroup/ToMMI/wiki/Dependencies)
 
 ## Need Help?
 If you encounter problems using the ToMMI framework please don't hesitate to contact us at cgvg.poli@gmail.com
